@@ -18,7 +18,7 @@ python ps2bios.py list bios.bin
 python ps2bios.py extract bios.bin -o extracted
 python ps2bios.py theme bios.bin --theme crystal -o themed.bin
 ```
-Read the [tutorial](docs/TUTORIAL.md) and try the [AI prompt](prompts/example-prompt.md).
+Read the [tutorial](docs/TUTORIAL.md) and try the [AI prompt](Prompts/example-prompt.md).
 
 ## Status
 Experimental. Only the v2.00 USA layout (2004-06-14) is supported. Output is checked by unpacking it again, which does not guarantee it renders correctly in every emulator.
